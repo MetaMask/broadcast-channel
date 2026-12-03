@@ -2,6 +2,12 @@
 
 ## X.X.X (comming soon)
 
+## 14.0.1
+
+### Patch Changes
+
+- e2deb48: Bump vite-plus from 1.5.0 to 1.8.0 and align the Vite alias (`vp migrate` + `vp install`), so `vp` commands resolve again. Also bumps the vitest family to 5.1.1, the versions vite-plus 1.8.0 peers expect.
+
 ## 14.0.0
 
 ### Major Changes
