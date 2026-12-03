@@ -74,8 +74,8 @@
     "@types/clone": "^2.1.4",
     "@types/detect-node": "^2.0.2",
     "@types/node": "^26.6.6",
-    "@vitest/browser-playwright": "5.1.0",
-    "@vitest/coverage-istanbul": "5.1.0",
+    "@vitest/browser-playwright": "5.1.1",
+    "@vitest/coverage-istanbul": "5.1.1",
     "clone": "^2.1.2",
     "concurrently": "^10.0.6",
     "detect-node": "^2.1.0",
@@ -87,7 +87,9 @@
     "testcafe": "^3.7.8",
     "typescript": "^7.0.2",
     "unload": "^2.4.1",
-    "vite-plus": "1.5.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vite-plus": "1.8.0",
+    "vitest": "5.1.1"
   },
   "lint-staged": {
     "!(*d).{js,ts,mjs,mts}": [
@@ -99,8 +101,8 @@
     ]
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.5.0",
-    "vitest": "5.1.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vitest": "5.1.1"
   },
   "engines": {
     "node": ">=24.22.0",
