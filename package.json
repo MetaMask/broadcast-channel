@@ -88,7 +88,7 @@
     "typescript": "^7.0.2",
     "unload": "^2.4.1",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
-    "vite-plus": "1.8.0",
+    "vite-plus": "1.12.0",
     "vitest": "5.1.1"
   },
   "lint-staged": {
